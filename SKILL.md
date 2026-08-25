@@ -6,8 +6,8 @@ metadata:
   creator: "helen.jar"
   homepage: "https://once-email.com"
   support_email: "tiantuowl@gmail.com"
-  license: "MIT"
-  version: "0.1.0"
+  license: "MIT-0"
+  version: "0.1.2"
 ---
 
 # SEO Delivery Guard

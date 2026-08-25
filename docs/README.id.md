@@ -3,12 +3,13 @@
 **Tata kelola pengembangan dan rilis SEO untuk agen pemrograman AI, selaras dengan batas resmi Google Search.**
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111827?logo=openai&logoColor=white)](../SKILL.md)
-[![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-2563eb)](../CHANGELOG.md)
-[![MIT License](https://img.shields.io/badge/license-MIT-16a34a)](../LICENSE)
+[![Version 0.1.2](https://img.shields.io/badge/version-0.1.2-2563eb)](../CHANGELOG.md)
+[![MIT-0 License](https://img.shields.io/badge/license-MIT--0-16a34a)](../LICENSE)
 [![Documentation languages: 10](https://img.shields.io/badge/docs-10%20languages-7c3aed)](../README.md#documentation)
 [![GitHub source](https://img.shields.io/badge/GitHub-pangxin12345%2Fseo--delivery--guard-181717?logo=github&logoColor=white)](https://github.com/pangxin12345/seo-delivery-guard)
 [![Official website](https://img.shields.io/badge/website-once--email.com-0f766e?logo=googlechrome&logoColor=white)](https://once-email.com)
 [![skills.sh](https://skills.sh/b/pangxin12345/seo-delivery-guard)](https://skills.sh/pangxin12345/seo-delivery-guard)
+[![ClawHub](https://img.shields.io/badge/ClawHub-seo--delivery--guard-f97316)](https://clawhub.ai/pangxin12345/skills/seo-delivery-guard)
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
@@ -76,6 +77,6 @@ SEO Delivery Guard adalah proyek sumber terbuka independen dan tidak berafiliasi
 - GitHub: [pangxin12345](https://github.com/pangxin12345)
 - Dukungan publik: [tiantuowl@gmail.com](mailto:tiantuowl@gmail.com)
 
-Lisensi MIT · Versi 0.1.0
+Lisensi MIT-0 · Versi 0.1.2
 
 Lihat perubahan di [CHANGELOG.md](../CHANGELOG.md).

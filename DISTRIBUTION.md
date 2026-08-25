@@ -5,7 +5,7 @@ SEO Delivery Guard uses one frozen public source for every channel. Platform-spe
 ## Channel classes
 
 - Public source: GitHub as the global canonical repository and Gitee as the China mirror.
-- Discovery and marketplaces: Skills.sh, ModelScope Skills Center, SkillHub, QoderWork, Kilo Marketplace, and any later channel with a verified official submission path.
+- Discovery and marketplaces: Skills.sh, ClawHub, ModelScope Skills Center, SkillHub, QoderWork, Kilo Marketplace, and any later channel with a verified official submission path.
 - Compatible clients: clients that load portable `SKILL.md` packages but do not provide a separately verified public marketplace.
 - Candidate channels: platforms whose current public submission or anonymous verification path has not been confirmed.
 
@@ -16,3 +16,5 @@ Before any channel is marked `published`, freeze an immutable version and source
 The official website and canonical public repository must link to each other's exact product pages using ordinary crawlable HTTPS links. Do not publish a repository-specific URL, download command, version, checksum, compatibility claim, marketplace badge, or availability statement until that target has been read back and verified.
 
 Private development controls, `AGENTS.md`, `.internal/`, CI configuration, credentials, platform adapters, policy snapshots, and release evidence are never part of the public repository or installable package.
+
+The complete public Skill is licensed under MIT-0. ClawHub uses the same frozen public content and the platform's required MIT-0 terms; no paid or attribution-restricted channel variant is produced.

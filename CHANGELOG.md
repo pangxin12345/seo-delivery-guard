@@ -2,6 +2,13 @@
 
 All notable public changes to SEO Delivery Guard are recorded here. Release publication status is tracked separately per channel.
 
+## 0.1.2 — 2026-08-25
+
+- Relicensed the complete public Skill from MIT to MIT-0 for unrestricted reuse without an attribution requirement.
+- Added ClawHub to the overseas release, verification, badge, and scheduled-audit baseline.
+- Kept all English and localized documentation, metadata, badges, and release controls synchronized with the new license and version.
+- Corrected the pinned ClawHub CLI version preflight before any external publication was approved.
+
 ## 0.1.0 — 2026-08-25
 
 - Added the portable text-only Skill and project-policy-first orchestration workflow.
